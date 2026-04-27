@@ -1,9 +1,11 @@
 import type { Metadata } from 'next'
 import { Analytics } from '@vercel/analytics/next'
-import { Inter, Manrope } from 'next/font/google'
+import { Inter, Poppins } from 'next/font/google'
 import Header from '@/components/header'
 import Footer from '@/components/footer'
 import BackToTop from '@/components/back-to-top'
+import ScrollProgress from '@/components/scroll-progress'
+import StickyConsultCTA from '@/components/sticky-consult-cta'
 import './globals.css'
 
 export const metadata: Metadata = {
@@ -72,9 +74,10 @@ const inter = Inter({
   display: 'swap',
 })
 
-const manrope = Manrope({
+const poppins = Poppins({
   subsets: ['latin'],
-  variable: '--font-manrope',
+  variable: '--font-poppins',
+  weight: ['400', '500', '600', '700'],
   display: 'swap',
 })
 
@@ -120,8 +123,9 @@ export default function RootLayout({
   }
 
   return (
-    <html lang="id" className={`${inter.variable} ${manrope.variable}`}>
+    <html lang="id" className={`${inter.variable} ${poppins.variable}`}>
       <body className="font-sans">
+        <ScrollProgress />
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-md focus:bg-background focus:px-4 focus:py-2 focus:text-sm focus:shadow-lg focus:outline-none"
@@ -133,6 +137,7 @@ export default function RootLayout({
           {children}
         </main>
         <Footer />
+        <StickyConsultCTA />
         <BackToTop />
         <Analytics />
         <script
