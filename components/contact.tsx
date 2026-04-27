@@ -119,8 +119,7 @@ export default function Contact() {
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4 text-balance">Hubungi Kami</h2>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto text-pretty">
-            Siap untuk memulai proyek Anda? Hubungi kami sekarang untuk konsultasi gratis dan dapatkan solusi terbaik
-            untuk bisnis Anda.
+            Hubungi PT Caraka Mulia untuk konsultasi pialang asuransi, manajemen risiko, dan pendampingan klaim.
           </p>
         </div>
 
@@ -135,9 +134,9 @@ export default function Contact() {
                   <div>
                     <h4 className="font-semibold text-foreground mb-1">Alamat Kantor</h4>
                     <p className="text-muted-foreground">
-                      Sadang Serang, Kecamatan Coblong,
+                      Jl. Jend. Sudirman,
                       <br />
-                      Kota Bandung, Jawa Barat 40133
+                      Jakarta
                       <br />
                       Indonesia
                     </p>
@@ -149,9 +148,13 @@ export default function Contact() {
                   <div>
                     <h4 className="font-semibold text-foreground mb-1">Telepon</h4>
                     <p className="text-muted-foreground">
-                      +62 877 2772 6316
+                      <a className="hover:text-primary transition-colors" href="tel:+622112345678">
+                        +62 21 1234 5678
+                      </a>
                       <br />
-                      +62 877 2772 6316 (WhatsApp)
+                      <a className="hover:text-primary transition-colors" href="https://wa.me/6281234567890">
+                        +62 812 3456 7890 (WhatsApp)
+                      </a>
                     </p>
                   </div>
                 </div>
@@ -161,9 +164,13 @@ export default function Contact() {
                   <div>
                     <h4 className="font-semibold text-foreground mb-1">Email</h4>
                     <p className="text-muted-foreground">
-                      bianalbaihaqi190@gmail.com
+                      <a className="hover:text-primary transition-colors" href="mailto:info@ptcarakamulia.co.id">
+                        info@ptcarakamulia.co.id
+                      </a>
                       <br />
-                      bianalbaihaqi190@gmail.com
+                      <a className="hover:text-primary transition-colors" href="mailto:info@ptcarakamulia.co.id">
+                        info@ptcarakamulia.co.id
+                      </a>
                     </p>
                   </div>
                 </div>
@@ -189,7 +196,7 @@ export default function Contact() {
               <CardContent className="p-0">
                 <div className="h-64 rounded-lg overflow-hidden">
                   <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.94679507369!2d107.6197560749963!3d-6.896967393102253!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e7b2a268fe9f%3A0x39901a06c547cc86!2sJl.%20Caladi%2C%20Sadang%20Serang%2C%20Kecamatan%20Coblong%2C%20Kota%20Bandung%2C%20Jawa%20Barat%2040133!5e0!3m2!1sid!2sid!4v1757769509288!5m2!1sid!2sid"
+                    src="https://www.google.com/maps?q=Jl.%20Jend.%20Sudirman%2C%20Jakarta%2C%20Indonesia&output=embed"
                     width="100%"
                     height="100%"
                     style={{ border: 0 }}
@@ -270,7 +277,7 @@ export default function Contact() {
                     name="subject"
                     value={formData.subject}
                     onChange={handleInputChange}
-                    placeholder="Konsultasi Pengembangan Website"
+                    placeholder="Konsultasi Program Asuransi / Manajemen Risiko"
                     className={errors.subject ? "border-red-500" : ""}
                   />
                   {errors.subject && <p className="text-sm text-red-500">{errors.subject}</p>}
@@ -283,7 +290,7 @@ export default function Contact() {
                     name="message"
                     value={formData.message}
                     onChange={handleInputChange}
-                    placeholder="Ceritakan tentang proyek atau kebutuhan Anda..."
+                    placeholder="Ceritakan kebutuhan proteksi, jenis industri, dan cakupan yang diharapkan..."
                     rows={5}
                     className={errors.message ? "border-red-500" : ""}
                   />

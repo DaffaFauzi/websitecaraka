@@ -1,79 +1,80 @@
+import Image from "next/image"
 import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { Linkedin, Twitter, Github } from "lucide-react"
+import { Linkedin, Mail } from "lucide-react"
 
 export default function Team() {
   const teamMembers = [
     {
       name: "Ahmad Rizki",
-      position: "CEO & Founder",
+      position: "Senior Insurance Broker",
       image: "/placeholder-user.jpg",
       description:
-        "Visioner dengan pengalaman 15+ tahun dalam industri teknologi. Memimpin perusahaan dengan fokus pada inovasi dan kepuasan klien.",
-      skills: ["Leadership", "Strategy", "Business Development"],
+        "Memimpin penempatan program asuransi korporasi dan memastikan struktur polis selaras dengan kebutuhan kontrak serta operasional.",
+      skills: ["Placement Strategy", "Policy Wording", "Negotiation"],
       social: {
         linkedin: "#",
-        twitter: "#",
+        email: "info@ptcarakamulia.co.id",
       },
     },
     {
       name: "Sari Dewi",
-      position: "CTO",
+      position: "Head of Risk Advisory",
       image: "/placeholder-user.jpg",
       description:
-        "Expert dalam arsitektur sistem dan teknologi cloud. Bertanggung jawab atas semua aspek teknis dan pengembangan produk.",
-      skills: ["Cloud Architecture", "DevOps", "System Design"],
+        "Menyusun risk assessment, rekomendasi kontrol, dan roadmap proteksi untuk meningkatkan ketahanan bisnis klien.",
+      skills: ["Risk Assessment", "Risk Survey", "Business Continuity"],
       social: {
         linkedin: "#",
-        github: "#",
+        email: "info@ptcarakamulia.co.id",
       },
     },
     {
       name: "Budi Santoso",
-      position: "Lead Developer",
+      position: "Claims Specialist",
       image: "/placeholder-user.jpg",
       description:
-        "Full-stack developer berpengalaman dengan keahlian dalam berbagai teknologi modern. Memimpin tim development dengan passion tinggi.",
-      skills: ["React", "Node.js", "Python"],
+        "Mendampingi proses klaim dari pemberitahuan awal, koordinasi survey, hingga negosiasi settlement yang transparan.",
+      skills: ["Claims Handling", "Documentation", "Settlement Support"],
       social: {
         linkedin: "#",
-        github: "#",
-        twitter: "#",
+        email: "info@ptcarakamulia.co.id",
       },
     },
     {
       name: "Maya Putri",
-      position: "UI/UX Designer",
+      position: "Placement & Underwriting Support",
       image: "/placeholder-user.jpg",
       description:
-        "Creative designer dengan eye for detail yang luar biasa. Menciptakan pengalaman user yang intuitif dan menarik.",
-      skills: ["UI Design", "UX Research", "Prototyping"],
+        "Mengelola data underwriting, kebutuhan survey, dan penyusunan slip untuk memastikan proses penutupan berjalan efektif.",
+      skills: ["Underwriting Data", "Slip Preparation", "Compliance"],
       social: {
         linkedin: "#",
-        twitter: "#",
+        email: "info@ptcarakamulia.co.id",
       },
     },
     {
       name: "Andi Wijaya",
-      position: "Project Manager",
+      position: "Account Manager",
       image: "/placeholder-user.jpg",
       description:
-        "Experienced project manager yang memastikan setiap proyek berjalan sesuai timeline dan budget yang ditetapkan.",
-      skills: ["Agile", "Scrum", "Team Management"],
+        "Menjadi penghubung utama klien untuk koordinasi kebutuhan program proteksi, endorsement, dan service level.",
+      skills: ["Client Service", "Endorsement", "Program Coordination"],
       social: {
         linkedin: "#",
+        email: "info@ptcarakamulia.co.id",
       },
     },
     {
       name: "Lisa Kartika",
-      position: "Marketing Director",
+      position: "Client Relations",
       image: "/placeholder-user.jpg",
       description:
-        "Strategic marketer dengan track record yang terbukti dalam digital marketing dan brand development.",
-      skills: ["Digital Marketing", "Brand Strategy", "Analytics"],
+        "Mendukung komunikasi layanan, kebutuhan dokumen, dan membantu memastikan pengalaman klien konsisten dan responsif.",
+      skills: ["Client Communication", "Service Quality", "Documentation"],
       social: {
         linkedin: "#",
-        twitter: "#",
+        email: "info@ptcarakamulia.co.id",
       },
     },
   ]
@@ -82,10 +83,12 @@ export default function Team() {
     <section id="team" className="py-20 bg-muted/30">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4 text-balance">Tim Kami</h2>
+          <h2 className="text-3xl md:text-4xl font-semibold tracking-tight text-foreground mb-4 text-balance">
+            Tenaga Ahli
+          </h2>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto text-pretty">
-            Bertemu dengan tim profesional kami yang berdedikasi untuk memberikan solusi terbaik bagi setiap klien.
-            Setiap anggota tim membawa keahlian unik dan passion yang tinggi.
+            Tim broker, konsultan risiko, dan spesialis klaim yang berfokus pada kejelasan proses, kualitas proteksi, dan
+            layanan yang responsif.
           </p>
         </div>
 
@@ -94,11 +97,15 @@ export default function Team() {
             <Card key={index} className="group hover:shadow-xl transition-all duration-300">
               <CardContent className="p-6 text-center">
                 <div className="relative mb-6">
-                  <img
-                    src={member.image || "/placeholder.svg"}
-                    alt={member.name}
-                    className="w-32 h-32 rounded-full mx-auto object-cover group-hover:scale-105 transition-transform duration-300"
-                  />
+                  <div className="relative mx-auto h-32 w-32 overflow-hidden rounded-full ring-1 ring-border group-hover:ring-primary/40 transition-colors">
+                    <Image
+                      src={member.image || "/placeholder.svg"}
+                      alt={member.name}
+                      fill
+                      sizes="128px"
+                      className="object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                    />
+                  </div>
                 </div>
                 <h3 className="text-xl font-semibold text-foreground mb-1">{member.name}</h3>
                 <p className="text-primary font-medium mb-3">{member.position}</p>
@@ -117,24 +124,18 @@ export default function Team() {
                     <a
                       href={member.social.linkedin}
                       className="text-muted-foreground hover:text-primary transition-colors"
+                      aria-label="LinkedIn"
                     >
                       <Linkedin className="w-5 h-5" />
                     </a>
                   )}
-                  {member.social.twitter && (
+                  {member.social.email && (
                     <a
-                      href={member.social.twitter}
+                      href={`mailto:${member.social.email}`}
                       className="text-muted-foreground hover:text-primary transition-colors"
+                      aria-label="Email"
                     >
-                      <Twitter className="w-5 h-5" />
-                    </a>
-                  )}
-                  {member.social.github && (
-                    <a
-                      href={member.social.github}
-                      className="text-muted-foreground hover:text-primary transition-colors"
-                    >
-                      <Github className="w-5 h-5" />
+                      <Mail className="w-5 h-5" />
                     </a>
                   )}
                 </div>

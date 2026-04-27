@@ -1,192 +1,157 @@
-import { Facebook, Twitter, Instagram, Linkedin, Youtube, Mail, Phone, MapPin } from "lucide-react"
+import Link from "next/link"
+import { Facebook, Instagram, Linkedin, Mail, Phone, MapPin } from "lucide-react"
 
 export default function Footer() {
   const currentYear = new Date().getFullYear()
 
   return (
-    <footer className="bg-background border-t">
+    <footer className="bg-zinc-900 text-white border-t border-white/10">
       <div className="container mx-auto px-4 py-12">
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-          {/* Company Info */}
           <div className="space-y-4">
             <div>
-              <h3 className="text-xl font-bold text-primary mb-2">TechSolutions</h3>
-              <p className="text-muted-foreground text-sm leading-relaxed">
-                Solusi teknologi terdepan untuk mengembangkan bisnis Anda. Kami berkomitmen memberikan layanan terbaik
-                dengan inovasi dan kualitas tinggi.
+              <h3 className="text-xl font-semibold text-white">PT Caraka Mulia</h3>
+              <p className="text-white/70 text-sm leading-relaxed mt-2">
+                Pialang asuransi dan konsultan manajemen risiko untuk membantu perusahaan merancang program proteksi,
+                melakukan penempatan asuransi, dan mempercepat pendampingan klaim.
               </p>
             </div>
 
             <div className="space-y-2">
-              <div className="flex items-center space-x-2 text-sm text-muted-foreground">
-                <MapPin className="w-4 h-4 flex-shrink-0" />
-                <span>Bandung, Indonesia</span>
+              <div className="flex items-center space-x-2 text-sm text-white/70">
+                <MapPin className="w-4 h-4 flex-shrink-0 text-white/70" />
+                <span>Indonesia</span>
               </div>
-              <div className="flex items-center space-x-2 text-sm text-muted-foreground">
-                <Phone className="w-4 h-4 flex-shrink-0" />
-                <span>+62 877 2772 6316</span>
+              <div className="flex items-center space-x-2 text-sm text-white/70">
+                <Phone className="w-4 h-4 flex-shrink-0 text-white/70" />
+                <span>+62 21 1234 5678</span>
               </div>
-              <div className="flex items-center space-x-2 text-sm text-muted-foreground">
-                <Mail className="w-4 h-4 flex-shrink-0" />
-                <span>bianalbaihaqi190@gmail.com</span>
+              <div className="flex items-center space-x-2 text-sm text-white/70">
+                <Mail className="w-4 h-4 flex-shrink-0 text-white/70" />
+                <span>info@ptcarakamulia.co.id</span>
               </div>
             </div>
           </div>
 
-          {/* Services */}
           <div>
-            <h4 className="font-semibold text-foreground mb-4">Layanan Kami</h4>
+            <h4 className="font-semibold text-white mb-4">Layanan</h4>
             <ul className="space-y-2">
               <li>
-                <a href="#services" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                  Pengembangan Website
-                </a>
+                <Link href="/layanan" className="text-sm text-white/70 hover:text-white transition-colors">
+                  Risk Management Consulting
+                </Link>
               </li>
               <li>
-                <a href="#services" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                  Aplikasi Mobile
-                </a>
+                <Link href="/layanan" className="text-sm text-white/70 hover:text-white transition-colors">
+                  Penempatan Asuransi
+                </Link>
               </li>
               <li>
-                <a href="#services" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                  Sistem Informasi
-                </a>
+                <Link href="/layanan" className="text-sm text-white/70 hover:text-white transition-colors">
+                  Analisis & Audit Risiko
+                </Link>
               </li>
               <li>
-                <a href="#services" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                  E-Commerce
-                </a>
+                <Link href="/layanan" className="text-sm text-white/70 hover:text-white transition-colors">
+                  Tender Assistance
+                </Link>
               </li>
               <li>
-                <a href="#services" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                  Digital Marketing
-                </a>
+                <Link href="/layanan" className="text-sm text-white/70 hover:text-white transition-colors">
+                  Pendampingan Klaim
+                </Link>
               </li>
               <li>
-                <a href="#services" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                  Konsultasi IT
-                </a>
+                <Link href="/produk-asuransi" className="text-sm text-white/70 hover:text-white transition-colors">
+                  Produk Asuransi
+                </Link>
               </li>
             </ul>
           </div>
 
-          {/* Company */}
           <div>
-            <h4 className="font-semibold text-foreground mb-4">Perusahaan</h4>
+            <h4 className="font-semibold text-white mb-4">Quick Links</h4>
             <ul className="space-y-2">
               <li>
-                <a href="#about" className="text-sm text-muted-foreground hover:text-primary transition-colors">
+                <Link href="/tentang-kami" className="text-sm text-white/70 hover:text-white transition-colors">
                   Tentang Kami
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#team" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                  Tim Kami
-                </a>
+                <Link href="/tenaga-ahli" className="text-sm text-white/70 hover:text-white transition-colors">
+                  Tenaga Ahli
+                </Link>
               </li>
               <li>
-                <a href="#portfolio" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                  Portfolio
-                </a>
+                <Link href="/berita" className="text-sm text-white/70 hover:text-white transition-colors">
+                  Berita
+                </Link>
               </li>
               <li>
-                <a href="#testimonials" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                  Testimoni
-                </a>
+                <Link href="/pustaka-klausa" className="text-sm text-white/70 hover:text-white transition-colors">
+                  Pustaka Klausa
+                </Link>
               </li>
               <li>
-                <a href="#contact" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                  Hubungi Kami
-                </a>
+                <Link href="/testimonial" className="text-sm text-white/70 hover:text-white transition-colors">
+                  Testimonial
+                </Link>
               </li>
               <li>
-                <a href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                  Karir
-                </a>
+                <Link href="/kontak" className="text-sm text-white/70 hover:text-white transition-colors">
+                  Kontak
+                </Link>
               </li>
             </ul>
           </div>
 
-          {/* Legal & Social */}
           <div>
-            <h4 className="font-semibold text-foreground mb-4">Legal & Sosial</h4>
-            <ul className="space-y-2 mb-6">
-              <li>
-                <a href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                  Kebijakan Privasi
-                </a>
-              </li>
-              <li>
-                <a href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                  Syarat & Ketentuan
-                </a>
-              </li>
-              <li>
-                <a href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                  FAQ
-                </a>
-              </li>
-              <li>
-                <a href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                  Blog
-                </a>
-              </li>
-            </ul>
-
-            <div>
-              <h5 className="font-medium text-foreground mb-3 text-sm">Ikuti Kami</h5>
-              <div className="flex space-x-3">
-                <a
-                  href="#"
-                  className="w-8 h-8 bg-muted rounded-full flex items-center justify-center hover:bg-primary hover:text-primary-foreground transition-colors"
-                >
-                  <Facebook className="w-4 h-4" />
-                </a>
-                <a
-                  href="#"
-                  className="w-8 h-8 bg-muted rounded-full flex items-center justify-center hover:bg-primary hover:text-primary-foreground transition-colors"
-                >
-                  <Twitter className="w-4 h-4" />
-                </a>
-                <a
-                  href="#"
-                  className="w-8 h-8 bg-muted rounded-full flex items-center justify-center hover:bg-primary hover:text-primary-foreground transition-colors"
-                >
-                  <Instagram className="w-4 h-4" />
-                </a>
-                <a
-                  href="#"
-                  className="w-8 h-8 bg-muted rounded-full flex items-center justify-center hover:bg-primary hover:text-primary-foreground transition-colors"
-                >
-                  <Linkedin className="w-4 h-4" />
-                </a>
-                <a
-                  href="#"
-                  className="w-8 h-8 bg-muted rounded-full flex items-center justify-center hover:bg-primary hover:text-primary-foreground transition-colors"
-                >
-                  <Youtube className="w-4 h-4" />
-                </a>
-              </div>
+            <h4 className="font-semibold text-white mb-4">Sosial</h4>
+            <p className="text-sm text-white/70 mb-4">
+              Ikuti pembaruan dan insight manajemen risiko serta proteksi asuransi dari PT Caraka Mulia.
+            </p>
+            <div className="flex space-x-3">
+              <a
+                href="#"
+                aria-label="Facebook"
+                className="w-9 h-9 rounded-full flex items-center justify-center bg-white/10 text-white/80 hover:bg-white/15 hover:text-white transition-colors"
+              >
+                <Facebook className="w-4 h-4" />
+              </a>
+              <a
+                href="#"
+                aria-label="Instagram"
+                className="w-9 h-9 rounded-full flex items-center justify-center bg-white/10 text-white/80 hover:bg-white/15 hover:text-white transition-colors"
+              >
+                <Instagram className="w-4 h-4" />
+              </a>
+              <a
+                href="#"
+                aria-label="LinkedIn"
+                className="w-9 h-9 rounded-full flex items-center justify-center bg-white/10 text-white/80 hover:bg-white/15 hover:text-white transition-colors"
+              >
+                <Linkedin className="w-4 h-4" />
+              </a>
             </div>
           </div>
         </div>
 
         {/* Bottom Bar */}
-        <div className="border-t mt-12 pt-8">
+        <div className="border-t border-white/10 mt-12 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
-            <p className="text-sm text-muted-foreground">
-              © {currentYear} Bian Al Baihaqi. Seluruh hak cipta dilindungi undang-undang.
+            <p className="text-sm text-white/60">
+              © {currentYear} PT Caraka Mulia. Seluruh hak cipta dilindungi undang-undang.
             </p>
             <div className="flex items-center space-x-6">
-              <a href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                Sitemap
-              </a>
-              <a href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                Bantuan
-              </a>
-              <a href="#" className="text-sm text-muted-foreground hover:text-primary transition-colors">
-                Kontak Support
-              </a>
+              <Link href="/" className="text-sm text-white/60 hover:text-white transition-colors">
+                Home
+              </Link>
+              <Link href="/tentang-kami" className="text-sm text-white/60 hover:text-white transition-colors">
+                Tentang Kami
+              </Link>
+              <Link href="/kontak" className="text-sm text-white/60 hover:text-white transition-colors">
+                Hubungi
+              </Link>
             </div>
           </div>
         </div>

@@ -1,89 +1,94 @@
+import Image from "next/image"
 import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { ExternalLink } from "lucide-react"
 
 export default function Portfolio() {
-  const projects = [
+  const products = [
     {
-      title: "E-Commerce Platform",
+      title: "Asuransi Konstruksi (CAR/EAR)",
       description:
-        "Platform e-commerce modern dengan fitur lengkap untuk toko online dengan sistem pembayaran terintegrasi.",
-      image: "/modern-ecommerce-interface.png",
-      tags: ["React", "Node.js", "MongoDB"],
-      category: "Web Development",
+        "Proteksi menyeluruh untuk proyek konstruksi dari risiko material damage hingga third party liability sesuai kontrak.",
+      image: "/modern-office-building-background.jpg",
+      tags: ["CAR", "EAR", "TPL", "Contract Review"],
+      category: "Engineering",
     },
     {
-      title: "Mobile Banking App",
+      title: "Asuransi Properti (Industrial All Risks)",
       description:
-        "Aplikasi mobile banking yang aman dan user-friendly dengan fitur transfer, pembayaran, dan investasi.",
-      image: "/mobile-banking-app.png",
-      tags: ["React Native", "Firebase", "API"],
-      category: "Mobile App",
-    },
-    {
-      title: "Corporate Website",
-      description: "Website corporate yang elegan dan profesional dengan sistem manajemen konten yang mudah digunakan.",
+        "Proteksi aset properti, pabrik, gudang, dan peralatan terhadap risiko kebakaran, ledakan, dan kerusakan lainnya.",
       image: "/professional-corporate-website.png",
-      tags: ["Next.js", "Tailwind", "CMS"],
-      category: "Web Development",
+      tags: ["IAR", "Fire", "Business Interruption", "Risk Survey"],
+      category: "Property",
     },
     {
-      title: "Inventory Management",
-      description: "Sistem manajemen inventori real-time untuk mengoptimalkan stok dan operasional gudang perusahaan.",
+      title: "Asuransi Kendaraan (Fleet)",
+      description: "Program proteksi kendaraan operasional dengan opsi perluasan dan pengelolaan klaim yang terstruktur.",
       image: "/inventory-management-dashboard.png",
-      tags: ["Vue.js", "Laravel", "MySQL"],
-      category: "Web Application",
+      tags: ["Comprehensive", "TLO", "Fleet Management", "Claims Assistance"],
+      category: "Motor",
     },
     {
-      title: "Learning Management System",
-      description: "Platform pembelajaran online dengan fitur video streaming, quiz interaktif, dan tracking progress.",
-      image: "/online-learning-platform.png",
-      tags: ["Angular", "Express", "PostgreSQL"],
-      category: "Education Platform",
+      title: "Marine Cargo Insurance",
+      description:
+        "Proteksi pengiriman barang untuk risiko transit darat/laut/udara, termasuk opsi warehouse-to-warehouse.",
+      image: "/modern-ecommerce-interface.png",
+      tags: ["ICC(A)", "ICC(B)", "ICC(C)", "Transit"],
+      category: "Marine",
     },
     {
-      title: "Healthcare Dashboard",
-      description: "Dashboard analitik untuk rumah sakit dengan visualisasi data pasien dan manajemen jadwal dokter.",
+      title: "Engineering Insurance (MB/MLOP)",
+      description:
+        "Proteksi mesin dan peralatan produksi terhadap kerusakan mendadak, serta gangguan usaha akibat breakdown.",
       image: "/healthcare-analytics-dashboard.png",
-      tags: ["React", "D3.js", "Python"],
-      category: "Healthcare",
+      tags: ["Machinery Breakdown", "MLOP", "Survey", "Underwriting Data"],
+      category: "Engineering",
+    },
+    {
+      title: "Risk Management Advisory",
+      description:
+        "Analisis risiko dan rekomendasi kontrol untuk meningkatkan ketahanan operasional dan kualitas proteksi.",
+      image: "/online-learning-platform.png",
+      tags: ["Risk Assessment", "Policy Wording", "Claims Playbook", "Governance"],
+      category: "Advisory",
     },
   ]
 
   return (
-    <section id="portfolio" className="py-20 bg-background">
+    <section id="produk-asuransi" className="py-20 bg-background">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4 text-balance">Portfolio Kami</h2>
+          <h2 className="text-3xl md:text-4xl font-semibold tracking-tight text-foreground mb-4 text-balance">
+            Produk Asuransi
+          </h2>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto text-pretty">
-            Berikut adalah beberapa proyek yang telah kami kerjakan dengan berbagai klien dari berbagai industri. Setiap
-            proyek menunjukkan komitmen kami terhadap kualitas dan inovasi.
+            Contoh program proteksi yang umum digunakan untuk kebutuhan korporasi. Struktur polis dapat disesuaikan
+            berdasarkan profil risiko dan kebutuhan operasional.
           </p>
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {projects.map((project, index) => (
+          {products.map((product, index) => (
             <Card key={index} className="group overflow-hidden hover:shadow-xl transition-all duration-300">
-              <div className="relative overflow-hidden">
-                <img
-                  src={project.image || "/placeholder.svg"}
-                  alt={project.title}
-                  className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300"
+              <div className="relative h-48 overflow-hidden">
+                <Image
+                  src={product.image || "/placeholder.svg"}
+                  alt={product.title}
+                  fill
+                  sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
+                  className="object-cover group-hover:scale-[1.04] transition-transform duration-300"
                 />
-                <div className="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-                  <ExternalLink className="w-8 h-8 text-white" />
-                </div>
+                <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-black/10 to-transparent" />
               </div>
               <CardContent className="p-6">
                 <div className="mb-2">
                   <Badge variant="secondary" className="text-xs">
-                    {project.category}
+                    {product.category}
                   </Badge>
                 </div>
-                <h3 className="text-xl font-semibold text-foreground mb-2">{project.title}</h3>
-                <p className="text-muted-foreground mb-4 text-pretty">{project.description}</p>
+                <h3 className="text-xl font-semibold text-foreground mb-2">{product.title}</h3>
+                <p className="text-muted-foreground mb-4 text-pretty">{product.description}</p>
                 <div className="flex flex-wrap gap-2">
-                  {project.tags.map((tag, tagIndex) => (
+                  {product.tags.map((tag, tagIndex) => (
                     <Badge key={tagIndex} variant="outline" className="text-xs">
                       {tag}
                     </Badge>

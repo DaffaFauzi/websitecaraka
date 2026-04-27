@@ -1,6 +1,7 @@
 "use client"
 
-import { useState, useEffect } from "react"
+import Image from "next/image"
+import { useEffect, useState } from "react"
 import { Card, CardContent } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { ChevronLeft, ChevronRight, Star } from "lucide-react"
@@ -10,44 +11,44 @@ export default function Testimonials() {
 
   const testimonials = [
     {
-      name: "Dr. Indra Kusuma",
-      position: "CEO, MediCare Hospital",
+      name: "H. Pratama",
+      position: "Head of Procurement",
       image: "/placeholder-user.jpg",
       rating: 5,
-      text: "Sistem manajemen rumah sakit yang dikembangkan sangat membantu operasional harian kami. Tim sangat profesional dan responsif terhadap kebutuhan kami.",
-      company: "MediCare Hospital",
+      text: "Tim PT Caraka Mulia membantu kami menyusun program asuransi konstruksi yang sesuai kontrak dan memastikan wording jelas. Responsnya cepat dan komunikasinya rapi.",
+      company: "Perusahaan Konstruksi",
     },
     {
-      name: "Rina Sari",
-      position: "Founder, Fashion Store",
+      name: "A. Nugroho",
+      position: "Plant Manager",
       image: "/placeholder-user.jpg",
       rating: 5,
-      text: "Platform e-commerce yang mereka buat meningkatkan penjualan online kami hingga 300%. Interface yang user-friendly dan fitur yang lengkap.",
-      company: "Fashion Store",
+      text: "Risk survey dan rekomendasi perbaikan yang diberikan sangat membantu. Penutupan properti menjadi lebih tepat dan proses underwriting lebih lancar.",
+      company: "Manufaktur",
     },
     {
-      name: "Bambang Hartono",
-      position: "Director, Logistics Corp",
+      name: "S. Kurnia",
+      position: "Finance Director",
       image: "/placeholder-user.jpg",
       rating: 5,
-      text: "Aplikasi tracking dan inventory management sangat membantu efisiensi operasional perusahaan. ROI yang kami dapatkan sangat memuaskan.",
-      company: "Logistics Corp",
+      text: "Pendampingan klaimnya detail dan terstruktur. Dokumen disiapkan sejak awal sehingga settlement berjalan lebih cepat dari estimasi awal.",
+      company: "Perdagangan & Distribusi",
     },
     {
-      name: "Sinta Maharani",
-      position: "Principal, Smart School",
+      name: "R. Amelia",
+      position: "Logistics Lead",
       image: "/placeholder-user.jpg",
       rating: 5,
-      text: "Learning Management System yang dikembangkan membuat proses belajar mengajar menjadi lebih interaktif dan efektif. Siswa dan guru sangat antusias.",
-      company: "Smart School",
+      text: "Untuk pengiriman barang, tim membantu memilih skema marine cargo yang sesuai dan menjelaskan klausul penting dengan bahasa yang mudah dipahami.",
+      company: "Logistics & Supply Chain",
     },
     {
-      name: "Agus Wijaya",
-      position: "Owner, Restaurant Chain",
+      name: "D. Santoso",
+      position: "General Affair Manager",
       image: "/placeholder-user.jpg",
       rating: 5,
-      text: "Sistem POS dan manajemen restoran yang terintegrasi membantu kami mengelola multiple outlet dengan lebih efisien. Highly recommended!",
-      company: "Restaurant Chain",
+      text: "Program asuransi kendaraan operasional kami jadi lebih rapi. Proses endorsement cepat dan selalu ada update status saat terjadi klaim.",
+      company: "Perusahaan Jasa",
     },
   ]
 
@@ -59,42 +60,48 @@ export default function Testimonials() {
     setCurrentIndex((prevIndex) => (prevIndex - 1 + testimonials.length) % testimonials.length)
   }
 
-  // Auto-slide functionality
   useEffect(() => {
-    const interval = setInterval(nextTestimonial, 5000)
+    const interval = setInterval(() => {
+      setCurrentIndex((prevIndex) => (prevIndex + 1) % testimonials.length)
+    }, 6000)
     return () => clearInterval(interval)
-  }, [])
+  }, [testimonials.length])
 
   return (
     <section id="testimonials" className="py-20 bg-background">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4 text-balance">Testimoni Klien</h2>
+          <h2 className="text-3xl md:text-4xl font-semibold tracking-tight text-foreground mb-4 text-balance">
+            Testimoni Klien
+          </h2>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto text-pretty">
-            Dengarkan apa yang dikatakan klien kami tentang layanan dan solusi yang telah kami berikan untuk bisnis
-            mereka.
+            Mendengar langsung dari klien kami tentang pengalaman pendampingan penutupan asuransi dan klaim.
           </p>
         </div>
 
         <div className="relative max-w-4xl mx-auto">
-          <Card className="overflow-hidden">
+          <Card className="overflow-hidden border-border/70 shadow-sm">
             <CardContent className="p-8 md:p-12">
               <div className="text-center">
                 <div className="mb-6">
-                  <img
-                    src={testimonials[currentIndex].image || "/placeholder.svg"}
-                    alt={testimonials[currentIndex].name}
-                    className="w-20 h-20 rounded-full mx-auto object-cover mb-4"
-                  />
+                  <div className="relative mx-auto mb-4 h-20 w-20 overflow-hidden rounded-full ring-1 ring-border">
+                    <Image
+                      src={testimonials[currentIndex].image || "/placeholder.svg"}
+                      alt={testimonials[currentIndex].name}
+                      fill
+                      sizes="80px"
+                      className="object-cover"
+                    />
+                  </div>
                   <div className="flex justify-center mb-4">
                     {[...Array(testimonials[currentIndex].rating)].map((_, i) => (
-                      <Star key={i} className="w-5 h-5 fill-yellow-400 text-yellow-400" />
+                      <Star key={i} className="w-5 h-5 fill-primary text-primary" />
                     ))}
                   </div>
                 </div>
 
                 <blockquote className="text-lg md:text-xl text-foreground mb-6 italic text-pretty">
-                  "{testimonials[currentIndex].text}"
+                  &ldquo;{testimonials[currentIndex].text}&rdquo;
                 </blockquote>
 
                 <div>
@@ -110,16 +117,18 @@ export default function Testimonials() {
           <Button
             variant="outline"
             size="icon"
-            className="absolute left-4 top-1/2 transform -translate-y-1/2 rounded-full bg-transparent"
+            className="absolute left-4 top-1/2 transform -translate-y-1/2 rounded-full bg-background/70 backdrop-blur border-border/70 hover:bg-background"
             onClick={prevTestimonial}
+            aria-label="Testimoni sebelumnya"
           >
             <ChevronLeft className="w-4 h-4" />
           </Button>
           <Button
             variant="outline"
             size="icon"
-            className="absolute right-4 top-1/2 transform -translate-y-1/2 rounded-full bg-transparent"
+            className="absolute right-4 top-1/2 transform -translate-y-1/2 rounded-full bg-background/70 backdrop-blur border-border/70 hover:bg-background"
             onClick={nextTestimonial}
+            aria-label="Testimoni berikutnya"
           >
             <ChevronRight className="w-4 h-4" />
           </Button>
@@ -133,6 +142,7 @@ export default function Testimonials() {
                   index === currentIndex ? "bg-primary" : "bg-muted"
                 }`}
                 onClick={() => setCurrentIndex(index)}
+                aria-label={`Buka testimoni ${index + 1}`}
               />
             ))}
           </div>
