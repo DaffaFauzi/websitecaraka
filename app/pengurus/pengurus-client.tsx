@@ -24,7 +24,7 @@ export default function PengurusClient() {
       {
         name: "Nama Pengurus A",
         role: "Direktur Utama",
-        image: "/placeholder-user.jpg",
+        image: "/people/person-1.svg",
         bio: "Memimpin strategi layanan dan memastikan kualitas eksekusi penempatan asuransi serta pendampingan klaim berjalan konsisten.",
         focus: ["Governance", "Client Strategy", "Quality Control"],
         email: "info@ptcarakamulia.co.id",
@@ -32,7 +32,7 @@ export default function PengurusClient() {
       {
         name: "Nama Pengurus B",
         role: "Direktur Operasional",
-        image: "/placeholder-user.jpg",
+        image: "/people/person-2.svg",
         bio: "Mengawal proses end-to-end: underwriting story, timeline penutupan, hingga monitoring renewal dan endorsement.",
         focus: ["Operations", "Process SLA", "Monitoring"],
         email: "info@ptcarakamulia.co.id",
@@ -40,7 +40,7 @@ export default function PengurusClient() {
       {
         name: "Nama Pengurus C",
         role: "Kepala Klaim",
-        image: "/placeholder-user.jpg",
+        image: "/people/person-3.svg",
         bio: "Membangun sistem klaim berbasis checklist dokumen dan milestone sehingga proses lebih cepat dan transparan.",
         focus: ["Claims", "Documentation", "Settlement"],
         email: "info@ptcarakamulia.co.id",
@@ -48,7 +48,7 @@ export default function PengurusClient() {
       {
         name: "Nama Pengurus D",
         role: "Kepala Risk Advisory",
-        image: "/placeholder-user.jpg",
+        image: "/people/person-4.svg",
         bio: "Memimpin risk survey dan rekomendasi kontrol untuk meningkatkan readiness serta kualitas underwriting.",
         focus: ["Risk Survey", "Advisory", "Benchmark"],
         email: "info@ptcarakamulia.co.id",
@@ -245,4 +245,3 @@ export default function PengurusClient() {
     </div>
   )
 }
-

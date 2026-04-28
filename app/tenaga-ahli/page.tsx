@@ -152,7 +152,7 @@ export default function TenagaAhliPage() {
                   >
                     <div className="flex items-start gap-4">
                       <div className="relative h-14 w-14 overflow-hidden rounded-2xl border bg-muted">
-                        <Image src="/placeholder-user.jpg" alt={p.name} fill sizes="56px" className="object-cover transition-transform duration-500 group-hover:scale-[1.06]" />
+                        <Image src="/people/person-2.svg" alt={p.name} fill sizes="56px" className="object-cover transition-transform duration-500 group-hover:scale-[1.06]" />
                       </div>
                       <div className="min-w-0">
                         <div className="font-semibold text-foreground">{p.name}</div>

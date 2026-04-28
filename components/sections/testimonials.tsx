@@ -17,7 +17,7 @@ export default function Testimonials() {
     {
       name: "H. Pratama",
       position: "Head of Procurement",
-      image: "/placeholder-user.jpg",
+      image: "/people/person-1.svg",
       rating: 5,
       text: "Tim PT Caraka Mulia membantu kami menyusun program asuransi konstruksi yang sesuai kontrak dan memastikan wording jelas. Responsnya cepat dan komunikasinya rapi.",
       company: "Perusahaan Konstruksi",
@@ -25,7 +25,7 @@ export default function Testimonials() {
     {
       name: "A. Nugroho",
       position: "Plant Manager",
-      image: "/placeholder-user.jpg",
+      image: "/people/person-2.svg",
       rating: 5,
       text: "Risk survey dan rekomendasi perbaikan yang diberikan sangat membantu. Penutupan properti menjadi lebih tepat dan proses underwriting lebih lancar.",
       company: "Manufaktur",
@@ -33,7 +33,7 @@ export default function Testimonials() {
     {
       name: "S. Kurnia",
       position: "Finance Director",
-      image: "/placeholder-user.jpg",
+      image: "/people/person-3.svg",
       rating: 5,
       text: "Pendampingan klaimnya detail dan terstruktur. Dokumen disiapkan sejak awal sehingga settlement berjalan lebih cepat dari estimasi awal.",
       company: "Perdagangan & Distribusi",
@@ -41,7 +41,7 @@ export default function Testimonials() {
     {
       name: "R. Amelia",
       position: "Logistics Lead",
-      image: "/placeholder-user.jpg",
+      image: "/people/person-4.svg",
       rating: 5,
       text: "Untuk pengiriman barang, tim membantu memilih skema marine cargo yang sesuai dan menjelaskan klausul penting dengan bahasa yang mudah dipahami.",
       company: "Logistics & Supply Chain",
@@ -49,7 +49,7 @@ export default function Testimonials() {
     {
       name: "D. Santoso",
       position: "General Affair Manager",
-      image: "/placeholder-user.jpg",
+      image: "/people/person-5.svg",
       rating: 5,
       text: "Program asuransi kendaraan operasional kami jadi lebih rapi. Proses endorsement cepat dan selalu ada update status saat terjadi klaim.",
       company: "Perusahaan Jasa",

@@ -93,7 +93,7 @@ export default function RootLayout({
     '@type': 'Organization',
     name: 'PT Caraka Mulia',
     url: siteUrl,
-    logo: `${siteUrl}/placeholder-logo.svg`,
+    logo: `${siteUrl}/brand/carakamulia-mark.svg`,
     description:
       'Perusahaan pialang asuransi dan konsultan manajemen risiko untuk kebutuhan korporasi dan bisnis.',
     sameAs: [],

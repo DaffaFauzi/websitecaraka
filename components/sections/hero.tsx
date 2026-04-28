@@ -50,8 +50,8 @@ export default function Hero() {
     >
       <div className="absolute inset-0">
         <Image
-          src="/modern-office-building-background.jpg"
-          alt="Gedung perkantoran modern"
+          src="/visual/hero-risk.svg"
+          alt="Ilustrasi proteksi risiko bisnis"
           fill
           priority
           sizes="100vw"
@@ -91,7 +91,7 @@ export default function Hero() {
                   isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
                 }`}
               >
-                Solusi penempatan asuransi yang terukur, profesional, dan terpercaya
+                Pemetaan risiko, penempatan polis, dan pendampingan klaim dengan alur kerja yang rapi untuk finance, legal, dan operasional.
               </p>
 
               <div
@@ -141,18 +141,18 @@ export default function Hero() {
               }`}
             >
               <div
-                className="relative overflow-hidden rounded-[28px] border border-white/14 bg-white/10 shadow-2xl backdrop-blur"
+                className="group relative overflow-hidden rounded-[28px] border border-white/14 bg-white/10 shadow-2xl backdrop-blur"
                 style={{ transform: `translateY(${parallaxY}px)` }}
               >
-                <div className="relative aspect-[4/3]">
+                <div className="media-frame aspect-[4/3] rounded-none border-0">
                   <Image
-                    src="/professional-corporate-website.png"
-                    alt="Dashboard asuransi modern"
+                    src="/visual/konsultasi.svg"
+                    alt="Ilustrasi konsultasi risiko dan program asuransi"
                     fill
                     sizes="(min-width: 1024px) 50vw, 100vw"
-                    className="object-cover"
+                    className="object-cover media-zoom"
                   />
-                  <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(2,6,23,0.4),rgba(2,6,23,0.08),rgba(2,6,23,0.78))]" />
+                  <div className="media-dim" />
                   <div className="absolute inset-0 bg-[radial-gradient(circle_at_25%_20%,rgba(59,130,246,0.26),transparent_60%)]" />
                   <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_65%,rgba(99,102,241,0.18),transparent_60%)]" />
                 </div>
@@ -183,14 +183,14 @@ export default function Hero() {
 
                 <div className="absolute -left-6 top-[46%] w-fit rounded-2xl border border-white/12 bg-white/10 px-4 py-3 backdrop-blur-xl shadow-lg animate-float-xy">
                   <div className="text-white">
-                    <div className="text-xs text-white/70">Klien aktif</div>
-                    <div className="font-display text-xl font-semibold tracking-tight">5000+</div>
+                    <div className="text-xs text-white/70">SLA layanan</div>
+                    <div className="font-display text-xl font-semibold tracking-tight">Respons cepat</div>
                   </div>
                 </div>
                 <div className="absolute -right-6 top-[28%] w-fit rounded-2xl border border-white/12 bg-white/10 px-4 py-3 backdrop-blur-xl shadow-lg animate-float-y">
                   <div className="text-white">
-                    <div className="text-xs text-white/70">Coverage</div>
-                    <div className="font-display text-xl font-semibold tracking-tight">100M+</div>
+                    <div className="text-xs text-white/70">Dokumen</div>
+                    <div className="font-display text-xl font-semibold tracking-tight">Checklist rapi</div>
                   </div>
                 </div>
 

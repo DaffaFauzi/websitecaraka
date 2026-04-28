@@ -21,35 +21,35 @@ const people = [
   {
     name: "Nama A",
     role: "Account Lead",
-    img: "/placeholder-user.jpg",
+    img: "/people/person-1.svg",
     summary: "Koordinasi kebutuhan program proteksi & komunikasi satu pintu.",
     socials: { linkedin: "#", email: "info@ptcarakamulia.co.id" },
   },
   {
     name: "Nama B",
     role: "Risk Advisor",
-    img: "/placeholder-user.jpg",
+    img: "/people/person-2.svg",
     summary: "Risk survey, rekomendasi kontrol, dan dokumentasi underwriting story.",
     socials: { linkedin: "#", email: "info@ptcarakamulia.co.id" },
   },
   {
     name: "Nama C",
     role: "Placement Specialist",
-    img: "/placeholder-user.jpg",
+    img: "/people/person-3.svg",
     summary: "Negosiasi penutupan, struktur program, dan monitoring polis.",
     socials: { linkedin: "#", email: "info@ptcarakamulia.co.id" },
   },
   {
     name: "Nama D",
     role: "Claims Specialist",
-    img: "/placeholder-user.jpg",
+    img: "/people/person-4.svg",
     summary: "Pendampingan klaim end-to-end dengan milestone dan checklist dokumen.",
     socials: { linkedin: "#", email: "info@ptcarakamulia.co.id" },
   },
   {
     name: "Nama E",
     role: "Underwriting Support",
-    img: "/placeholder-user.jpg",
+    img: "/people/person-5.svg",
     summary: "Menyiapkan slip, data underwriting, dan compliance dokumen.",
     socials: { linkedin: "#", email: "info@ptcarakamulia.co.id" },
   },
@@ -165,4 +165,3 @@ export default function TeamPage() {
     </div>
   )
 }
-

@@ -15,25 +15,25 @@ export default function ProdukUnggulanClient() {
         title: "Properti + BI",
         desc: "Proteksi aset utama dan kesinambungan bisnis dengan pendekatan risk survey.",
         tags: ["IAR", "Fire", "BI"],
-        img: "/modern-office-building-background.jpg",
+        img: "/visual/property-assets.svg",
       },
       {
         title: "Engineering (CAR/EAR)",
         desc: "Program proyek dengan klausul yang rapi mengikuti kontrak dan risk appetite.",
         tags: ["CAR/EAR", "TPL", "MB"],
-        img: "/professional-corporate-website.png",
+        img: "/visual/construction-project.svg",
       },
       {
         title: "Marine Cargo",
         desc: "Proteksi pengiriman yang jelas untuk domestic + international trade.",
         tags: ["ICC(A)", "W2W", "Transit"],
-        img: "/modern-ecommerce-interface.png",
+        img: "/visual/marine-cargo.svg",
       },
       {
         title: "Fleet Kendaraan",
         desc: "Skema proteksi kendaraan operasional dengan monitoring endorsement.",
         tags: ["Comprehensive", "TLO", "Fleet"],
-        img: "/inventory-management-dashboard.png",
+        img: "/visual/vehicle-fleet.svg",
       },
     ],
     [],
@@ -129,20 +129,20 @@ export default function ProdukUnggulanClient() {
               <article
                 key={item.title}
                 className={cn(
-                  "snap-center shrink-0 w-[86%] sm:w-[520px] md:w-[620px] rounded-[28px] border bg-background/70 shadow-sm backdrop-blur-sm overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl",
+                  "group snap-center shrink-0 w-[86%] sm:w-[520px] md:w-[620px] rounded-[28px] border bg-background/70 shadow-sm backdrop-blur-sm overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl",
                   idx === activeIndex ? "ring-1 ring-primary/20" : "",
                 )}
               >
-                <div className="relative h-52">
+                <div className="media-frame h-52 rounded-none border-0 border-b">
                   <Image
                     src={item.img || "/placeholder.svg"}
                     alt={item.title}
                     fill
                     sizes="(min-width: 768px) 620px, 86vw"
-                    className="object-cover"
+                    className="object-cover media-zoom"
                     loading="lazy"
                   />
-                  <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(2,6,23,0.10),rgba(2,6,23,0.55))]" />
+                  <div className="media-dim" />
                   <div className="absolute left-6 top-6">
                     <Badge className="bg-white/10 text-white border-white/10 backdrop-blur" variant="outline">
                       #{idx + 1}
@@ -191,4 +191,3 @@ export default function ProdukUnggulanClient() {
     </div>
   )
 }
-

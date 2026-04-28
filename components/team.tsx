@@ -8,7 +8,7 @@ export default function Team() {
     {
       name: "Ahmad Rizki",
       position: "Senior Insurance Broker",
-      image: "/placeholder-user.jpg",
+      image: "/people/person-1.svg",
       description:
         "Memimpin penempatan program asuransi korporasi dan memastikan struktur polis selaras dengan kebutuhan kontrak serta operasional.",
       skills: ["Placement Strategy", "Policy Wording", "Negotiation"],
@@ -20,7 +20,7 @@ export default function Team() {
     {
       name: "Sari Dewi",
       position: "Head of Risk Advisory",
-      image: "/placeholder-user.jpg",
+      image: "/people/person-2.svg",
       description:
         "Menyusun risk assessment, rekomendasi kontrol, dan roadmap proteksi untuk meningkatkan ketahanan bisnis klien.",
       skills: ["Risk Assessment", "Risk Survey", "Business Continuity"],
@@ -32,7 +32,7 @@ export default function Team() {
     {
       name: "Budi Santoso",
       position: "Claims Specialist",
-      image: "/placeholder-user.jpg",
+      image: "/people/person-3.svg",
       description:
         "Mendampingi proses klaim dari pemberitahuan awal, koordinasi survey, hingga negosiasi settlement yang transparan.",
       skills: ["Claims Handling", "Documentation", "Settlement Support"],
@@ -44,7 +44,7 @@ export default function Team() {
     {
       name: "Maya Putri",
       position: "Placement & Underwriting Support",
-      image: "/placeholder-user.jpg",
+      image: "/people/person-4.svg",
       description:
         "Mengelola data underwriting, kebutuhan survey, dan penyusunan slip untuk memastikan proses penutupan berjalan efektif.",
       skills: ["Underwriting Data", "Slip Preparation", "Compliance"],
@@ -56,7 +56,7 @@ export default function Team() {
     {
       name: "Andi Wijaya",
       position: "Account Manager",
-      image: "/placeholder-user.jpg",
+      image: "/people/person-5.svg",
       description:
         "Menjadi penghubung utama klien untuk koordinasi kebutuhan program proteksi, endorsement, dan service level.",
       skills: ["Client Service", "Endorsement", "Program Coordination"],
@@ -68,7 +68,7 @@ export default function Team() {
     {
       name: "Lisa Kartika",
       position: "Client Relations",
-      image: "/placeholder-user.jpg",
+      image: "/people/person-1.svg",
       description:
         "Mendukung komunikasi layanan, kebutuhan dokumen, dan membantu memastikan pengalaman klien konsisten dan responsif.",
       skills: ["Client Communication", "Service Quality", "Documentation"],

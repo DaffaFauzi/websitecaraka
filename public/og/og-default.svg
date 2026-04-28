@@ -1,0 +1,49 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="60" x2="1080" y2="570" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#020617"/>
+      <stop offset="0.55" stop-color="#0B1B3A"/>
+      <stop offset="1" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(320 210) rotate(90) scale(260 380)">
+      <stop stop-color="#3B82F6" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(900 450) rotate(90) scale(260 380)">
+      <stop stop-color="#A78BFA" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stroke" x1="360" y1="190" x2="860" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#93C5FD"/>
+      <stop offset="1" stop-color="#C4B5FD"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" rx="56" fill="url(#bg)"/>
+  <circle cx="320" cy="210" r="260" fill="url(#g1)"/>
+  <circle cx="900" cy="450" r="260" fill="url(#g2)"/>
+
+  <g opacity="0.16">
+    <path d="M100 160H1100" stroke="#94A3B8" stroke-width="1"/>
+    <path d="M100 240H1100" stroke="#94A3B8" stroke-width="1"/>
+    <path d="M100 320H1100" stroke="#94A3B8" stroke-width="1"/>
+    <path d="M100 400H1100" stroke="#94A3B8" stroke-width="1"/>
+    <path d="M100 480H1100" stroke="#94A3B8" stroke-width="1"/>
+    <path d="M240 100V530" stroke="#94A3B8" stroke-width="1"/>
+    <path d="M380 100V530" stroke="#94A3B8" stroke-width="1"/>
+    <path d="M520 100V530" stroke="#94A3B8" stroke-width="1"/>
+    <path d="M660 100V530" stroke="#94A3B8" stroke-width="1"/>
+    <path d="M800 100V530" stroke="#94A3B8" stroke-width="1"/>
+    <path d="M940 100V530" stroke="#94A3B8" stroke-width="1"/>
+  </g>
+
+  <path
+    d="M600 170C495 198 410 286 410 400C410 506 495 592 600 610C705 592 790 506 790 400C790 286 705 198 600 170Z"
+    stroke="url(#stroke)"
+    stroke-width="18"
+    stroke-linejoin="round"
+    opacity="0.92"
+  />
+  <path d="M520 410L575 465L690 350" stroke="#E2E8F0" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity="0.92"/>
+</svg>
+

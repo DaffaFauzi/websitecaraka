@@ -1,0 +1,54 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="220" y1="120" x2="1380" y2="880" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#020617"/>
+      <stop offset="0.58" stop-color="#06213E"/>
+      <stop offset="1" stop-color="#08335F"/>
+    </linearGradient>
+    <radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(520 300) rotate(90) scale(430 600)">
+      <stop stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1120 720) rotate(90) scale(430 600)">
+      <stop stop-color="#A78BFA" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stroke" x1="520" y1="330" x2="1100" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7DD3FC"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="1000" rx="72" fill="url(#bg)"/>
+  <circle cx="520" cy="300" r="430" fill="url(#g1)"/>
+  <circle cx="1120" cy="720" r="430" fill="url(#g2)"/>
+
+  <g opacity="0.18">
+    <path d="M220 720H1380" stroke="#94A3B8" stroke-width="1"/>
+    <path d="M220 620H1380" stroke="#94A3B8" stroke-width="1"/>
+    <path d="M220 520H1380" stroke="#94A3B8" stroke-width="1"/>
+    <path d="M220 420H1380" stroke="#94A3B8" stroke-width="1"/>
+    <path d="M220 320H1380" stroke="#94A3B8" stroke-width="1"/>
+  </g>
+
+  <g opacity="0.95">
+    <path d="M560 660C650 710 740 730 800 730C860 730 950 710 1040 660" stroke="#E2E8F0" stroke-width="18" stroke-linecap="round"/>
+    <path d="M600 620H1000" stroke="url(#stroke)" stroke-width="18" stroke-linecap="round"/>
+    <path d="M640 620V520H960V620" stroke="#E2E8F0" stroke-width="18" stroke-linejoin="round"/>
+    <path d="M640 560H960" stroke="#E2E8F0" stroke-opacity="0.6" stroke-width="18" stroke-linecap="round"/>
+    <path d="M680 520V470H920V520" stroke="#7DD3FC" stroke-width="18" stroke-linejoin="round"/>
+    <path d="M800 470V420" stroke="#E2E8F0" stroke-width="18" stroke-linecap="round" opacity="0.8"/>
+    <path d="M770 450H830" stroke="#E2E8F0" stroke-width="18" stroke-linecap="round" opacity="0.8"/>
+  </g>
+
+  <g opacity="0.85">
+    <path d="M240 250C240 222 262 200 290 200H510C538 200 560 222 560 250V350C560 378 538 400 510 400H290C262 400 240 378 240 350V250Z" fill="#0B1220" stroke="#334155"/>
+    <path d="M282 284H530" stroke="#7DD3FC" stroke-width="14" stroke-linecap="round"/>
+    <path d="M282 324H440" stroke="#E2E8F0" stroke-opacity="0.7" stroke-width="14" stroke-linecap="round"/>
+  </g>
+
+  <g opacity="0.55">
+    <path d="M520 760C600 820 700 850 800 850C900 850 1000 820 1080 760" stroke="#7DD3FC" stroke-width="12" stroke-linecap="round"/>
+  </g>
+</svg>
+
